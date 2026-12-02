@@ -45,7 +45,11 @@ on rend le fichier exécutable
 
 ## Partie 2 : Connexion depuis Windows avec RealVNC Viewer
 #### 1_Récupérer l'adresse IP d'Ubuntu
+![](captures/ipu.png)
+
 #### 2_Vérifier la communication entre Windows et Ubuntu
+![](captures/test_connect.png)
+
 #### 3_Installer RealVNC Viewer
 #### 4_
 #### 5_
