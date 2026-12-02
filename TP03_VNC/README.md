@@ -48,7 +48,7 @@ on rend le fichier exécutable
 ![](captures/ipU.png)
 
 #### 2_Vérifier la communication entre Windows et Ubuntu
-![](captures/test_connect.png)
+![](captures/teste_connect.png)
 
 #### 3_Installation RealVNC Viewer
 ![](captures/installation_realvnc.png)
