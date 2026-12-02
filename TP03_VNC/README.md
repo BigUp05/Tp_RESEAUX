@@ -13,6 +13,7 @@
 ### Objectif: Configurer un serveur VNC sur une machine Linux pour permettre une prise de
 contrôle distante sécurisée et efficace.
 
+## I_ VNC
 
 ## Partie 1 : Installation et Configuration du Serveur VNC
 Mon système est déjà à jour et j'avais déjà installer VNC et l'environnement graphique
@@ -71,4 +72,8 @@ Malheureusement cette fois ça n'a pas marché
 ![](captures/error_vnc_ssh.png)
 
 
+
+## II_ NoVNC
+
+## Partie 4 : Installation et configuration de noVNC
 
