@@ -44,6 +44,11 @@ on rend le fichier exécutable
 ![](captures/redemarrer_vnc.png)
 
 ## Partie 2 : Connexion depuis Windows avec RealVNC Viewer
+#### 1_Récupérer l'adresse IP d'Ubuntu
+#### 2_Vérifier la communication entre Windows et Ubuntu
+#### 3_Installer RealVNC Viewer
+#### 4_
+#### 5_
 
 
 
