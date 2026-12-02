@@ -15,21 +15,35 @@ contrôle distante sécurisée et efficace.
 
 
 ## Partie 1 : Installation et Configuration du Serveur VNC
-
+Mon système est déjà à jour et j'avais déjà installer VNC et l'environnement graphique
 ###  Mise à jour de la machine et Installation du Serveur VNC 
 #### 1_ Mise à jour
+![update](captures/mise_a_jour.png)
+
 #### 2_ installation du serveur VNC
+![downloading VNC](captures/installation_de_vnc.png)
+
 #### 3_Installer l'environnement graphique XFCE
+![downloading xfce4](captures/installation_de_xfce4.png)
+
 #### 4_Initialiser le serveur VNC
+![initialisation du serveur VNC](captures/initialiser_vncserver.png)
+
 #### 5_Arrêter temporairement le serveur
+![arret du serveur](captures/arret_vnc.png)
+
 #### 6_Configurer le fichier xstartup
 Ce fichier indique à VNC quel environnement graphique démarrer lors d'une connexion.
 on remplace l'ancienne contenu par
 on rend le fichier exécutable
+![configuration](captures/config_fich_xstartup2.png)
+![configuration](captures/config_fich_xstartup.png)
+![](captures/rendre_executable.png)
+
 #### 7_Redémarrer le serveur VNC
+![](captures/redemarrage_vnc.png)
 
-
-## Partie 1 : Connexion depuis Windows avec RealVNC Viewer
+## Partie 2 : Connexion depuis Windows avec RealVNC Viewer
 
 
 
