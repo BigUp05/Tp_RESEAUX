@@ -41,7 +41,7 @@ on rend le fichier exécutable
 ![](captures/rendre_executable.png)
 
 #### 7_Redémarrer le serveur VNC
-![](captures/redemarrage_vnc.png)
+![](captures/redemarrer_vnc.png)
 
 ## Partie 2 : Connexion depuis Windows avec RealVNC Viewer
 
