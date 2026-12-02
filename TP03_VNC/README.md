@@ -54,7 +54,21 @@ on rend le fichier exécutable
 ![](captures/installation_realvnc.png)
 
 #### 4_Configurer la connexion
-#### 5_
+![][captures/connect.png)
+
+## Partie 3 : Sécuriser VNC avec un tunnel SSH
+
+### 1_Activation de SSH
+![][captures/active_ssh.png)
+###2_Créer le tunnel depuis Windows
+![](captures/connect_ssh.png)
+
+### 3_Se connecter avec RealVNC via SSH
+![](captures/vnc_ssh.png)
+
+Malheureusement cette fois ça n'a pas marché
+
+![](TP03_VNC/captures/error_vnc_ssh.png)
 
 
 
