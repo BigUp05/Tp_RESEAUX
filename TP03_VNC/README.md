@@ -54,7 +54,7 @@ on rend le fichier exécutable
 ![](captures/installation_realvnc.png)
 
 #### 4_Configurer la connexion
-![][captures/connect.png)
+![](captures/connect.png)
 
 ## Partie 3 : Sécuriser VNC avec un tunnel SSH
 
@@ -68,7 +68,7 @@ on rend le fichier exécutable
 
 Malheureusement cette fois ça n'a pas marché
 
-![](TP03_VNC/captures/error_vnc_ssh.png)
+![](captures/error_vnc_ssh.png)
 
 
 
