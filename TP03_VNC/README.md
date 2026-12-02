@@ -50,7 +50,9 @@ on rend le fichier exécutable
 #### 2_Vérifier la communication entre Windows et Ubuntu
 ![](captures/test_connect.png)
 
-#### 3_Installer RealVNC Viewer
+#### 3_Installation RealVNC Viewer
+![](captures/installation_realvnc.png)
+
 #### 4_
 #### 5_
 
