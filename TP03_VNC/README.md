@@ -105,3 +105,21 @@ Malheureusement cette fois ça n'a pas marché
 #### 6.2 Accéder à noVNC depuis Windows
 ![connectU_novnc](captures_novnc/connectU_novnc.png)
 ![connect_succ](captures_novnc/connect_succ.png)
+
+### 7_Sécuriser noVNC avec un tunnel SSH
+
+####7.1 Vérifier que noVNC fonctionne
+
+![](captures_novnc/Capture_d_écran_2026-12-03_214851.png)
+
+####7.2 Créer le tunnel SSH depuis Windows et Accéder à noVNC via le tunnel
+
+![](captures_novnc/Capture_d_écran_2026-12-03_214728.png)
+
+#### 7.3 Accéder à noVNC via le tunnel
+
+![](captures_novnc/Capture_d_écran_2026-12-03_214534.png)
+
+![](captures_novnc/Capture_d_écran_2026-12-03_214543.png)
+
+![](captures_novnc/Capture_d_écran_2026-12-03_214600.png)
