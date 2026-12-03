@@ -81,27 +81,27 @@ Malheureusement cette fois ça n'a pas marché
 ![install_git]()
 
 ### 2_Téléchargement de noVNC
-![clonage_novnc]()
+![clonage_novnc](captures_novnc/install_git.png)
 
 ### 3_Accéder au répertoire noVNC
-![acces_repertoire_novnc]()
+![acces_repertoire_novnc](captures_novnc/acces_repertoire_novnc.png)
 
 ### 4_Installer Websockify
-![install_websockify]()
+![install_websockify](captures_novnc/install_websockify.png)
 
 ### 5_Configuration du serveur VNC pour noVNC
 
 #### 5.1 Démarrer une session VNC
-![demarrage_session]()
+![demarrage_session](captures_novnc/demarrage_session.png)
 
 #### 5.2 Configurer xstartup
-![config_xstartup]()
+![config_xstartup](captures_novnc/config_xstartup.png)
 
 ### 6_Lancer noVNC et configurer le service Web
 
 #### 6.1 Lancer noVNC
-![lancement_novnc serveur]()
+![lancement_novnc serveur](captures_novnc/lancement_novnc_serveur.png)
 
 #### 6.2 Accéder à noVNC depuis Windows
-![connectU_novnc]()
-![connect_succ]()
+![connectU_novnc](captures_novnc/connectU_novnc.png)
+![connect_succ](captures_novnc/connect_succ.png)
