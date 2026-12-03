@@ -73,7 +73,35 @@ Malheureusement cette fois ça n'a pas marché
 
 
 
-## II_ NoVNC
+## II_ Mise en Place d’un Accès noVNC pour le Contrôle à Distance via un Navigateur Web
 
 ## Partie 4 : Installation et configuration de noVNC
 
+### 1_Installation de Git
+![install_git]()
+
+### 2_Téléchargement de noVNC
+![clonage_novnc]()
+
+### 3_Accéder au répertoire noVNC
+![acces_repertoire_novnc]()
+
+### 4_Installer Websockify
+![install_websockify]()
+
+### 5_Configuration du serveur VNC pour noVNC
+
+#### 5.1 Démarrer une session VNC
+![demarrage_session]()
+
+#### 5.2 Configurer xstartup
+![config_xstartup]()
+
+### 6_Lancer noVNC et configurer le service Web
+
+#### 6.1 Lancer noVNC
+![lancement_novnc serveur]()
+
+#### 6.2 Accéder à noVNC depuis Windows
+![connectU_novnc]()
+![connect_succ]()
